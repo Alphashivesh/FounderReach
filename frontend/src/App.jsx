@@ -25,9 +25,9 @@ const SAMPLE_PROFILES = [
   {
     label: "Preset 1: AI & Full-Stack Engineer",
     data: {
-      full_name: "Somesh Kumar",
-      email: "somesh.test@example.com",
-      education: "B.Tech in Computer Science & Engineering, NIT Bhopal",
+      full_name: "Shivesh Kumar",
+      email: "shivesh.test@example.com",
+      education: "B.Tech in Computer Science & Engineering, NIT Meghalaya",
       skills: ["Python", "C++", "React", "Next.js", "FastAPI", "Node.js", "PostgreSQL", "Docker", "AWS", "LLMs", "RAG"],
       interests: ["Generative AI", "AI Agents", "Developer Tools", "Full-Stack Engineering", "Cloud Infrastructure"],
       experience:

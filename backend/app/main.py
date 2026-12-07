@@ -139,9 +139,9 @@ def init_db():
             VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?)
         """,
             (
-                "Somesh Kumar",
-                "somesh.test@example.com",
-                "B.Tech in Computer Science & Engineering, NIT Bhopal",
+                "Shivesh Kumar",
+                "shivesh.test@example.com",
+                "B.Tech in Computer Science & Engineering, NIT Meghalaya",
                 json.dumps(
                     [
                         "Python",
