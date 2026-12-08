@@ -51,7 +51,6 @@ Open `http://127.0.0.1:3000`. *(Optional: if Ollama is running locally with `nom
 * Uploaded PDFs are processed in memory and never saved to disk.
 * Real founder email addresses are strictly blocked from SMTP dispatch during testing.
 
-```
 
 ### Push the Clean `README.md` to GitHub
 
@@ -62,5 +61,4 @@ cd C:\Users\shive\FounderReach
 git add README.md
 git commit -m "Clean up README.md and add live Vercel deployment link"
 git push origin main
-
 ```
